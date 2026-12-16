@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this data, please credit it as below."
+title: "SwitchWize open data: U.S. savings, CD and Fed pass-through rates"
+type: dataset
+authors:
+  - name: "SwitchWize Research Desk"
+repository-code: "https://www.switchwize.com/data-center"
+url: "https://www.switchwize.com/data-center"
+date-released: "2026-12-16"
+license: CC-BY-4.0
+license-url: "https://creativecommons.org/licenses/by/4.0/"
