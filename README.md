@@ -13,7 +13,7 @@ Last updated: 2026-12-16
 | [Bank Gap Index](latest/bank-gap-index.csv) | How far the best savings rate sits above the national average, and what the gap costs a saver in a year. | 7 | [/bank-gap-index](https://www.switchwize.com/bank-gap-index) |
 | [Fed hike pass-through](latest/fed-hike-pass-through.csv) | How much of each Fed rate move banks passed on to savers. | 95 | [/fed-hike-tracker](https://www.switchwize.com/fed-hike-tracker) |
 | [Fed Day Scoreboard](latest/fed-scoreboard.csv) | Which banks passed each 2026 Fed move on to savings and 1-year CD rates, and how fast. | 323 | [/fed-day-scoreboard](https://www.switchwize.com/fed-day-scoreboard) |
-| [Bank deposit spread](latest/bank-deposit-spread.csv) | What U.S. banks earn on what they hold against what they pay on deposits, by bank size, each quarter, from FDIC filings. | 215 | [/research/bank-deposit-spread](https://www.switchwize.com/research/bank-deposit-spread) |
+| [Bank deposit spread](latest/bank-deposit-spread.csv) | What U.S. banks earn on what they hold against what they pay on deposits, by bank size, each quarter, from FDIC filings. | 210 | [/research/bank-deposit-spread](https://www.switchwize.com/research/bank-deposit-spread) |
 
 Each file is in `latest/`. A dated copy of every day's files is kept in `snapshots/`, so you can see how a number changed.
 
