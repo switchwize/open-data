@@ -100,6 +100,26 @@ Columns, in order:
 
 Definitions and method: https://www.switchwize.com/fed-day-scoreboard
 
+## CD versus Treasury spread (`cd-treasury-spread.csv`)
+
+Best and middle CD rates against the Treasury yield for the same term.
+
+Columns, in order:
+
+- `term_months`
+- `label`
+- `cd_best_apy`
+- `cd_best_bank`
+- `cd_median_apy`
+- `cd_bank_count`
+- `treasury_yield`
+- `treasury_date`
+- `best_spread_bps`
+- `median_spread_bps`
+- `verdict`
+
+Definitions and method: https://www.switchwize.com/cd-vs-treasury
+
 ## Bank deposit spread (`bank-deposit-spread.csv`)
 
 What U.S. banks earn on what they hold against what they pay on deposits, by bank size, each quarter, from FDIC filings.
