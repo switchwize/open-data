@@ -1,0 +1,5 @@
+term_months,label,cd_best_apy,cd_best_bank,cd_median_apy,cd_bank_count,treasury_yield,treasury_date,best_spread_bps,median_spread_bps,verdict
+3,3-month,4.3,Bank5 Connect,2.75,41,4.42,2026-12-18,-12,-167,treasury_pays_more
+12,1-year,4.85,Merrick Bank,4.11,68,4.74,2026-12-18,11,-63,cd_pays_more
+24,2-year,5,Barclays,3.5,68,4.81,2026-12-18,19,-131,cd_pays_more
+60,5-year,5.1,Popular Direct,3.4,65,4.82,2026-12-18,28,-142,cd_pays_more
