@@ -2,14 +2,14 @@
 
 Daily files from SwitchWize, a free U.S. rate and fee comparison site. Rates are read from each bank's own page. No bank pays to be listed or ranked.
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 ## Files
 
 | File | What it holds | Rows | Page with the same numbers |
 |---|---|---|---|
-| [Savings Rate Standstill](latest/rate-standstill.csv) | One row per savings bank: days at the current standard rate, raises, cuts and the last change date. | 24 | [/rate-standstill](https://www.switchwize.com/rate-standstill) |
-| [Savings Rate Index](latest/savings-rate-index.csv) | The average standard savings rate across verified banks, one row per day. | 76 | [/savings-rate-index](https://www.switchwize.com/savings-rate-index) |
+| [Savings Rate Standstill](latest/rate-standstill.csv) | One row per savings bank: days at the current standard rate, raises, cuts and the last change date. | 23 | [/rate-standstill](https://www.switchwize.com/rate-standstill) |
+| [Savings Rate Index](latest/savings-rate-index.csv) | The average standard savings rate across verified banks, one row per day. | 77 | [/savings-rate-index](https://www.switchwize.com/savings-rate-index) |
 | [Bank Gap Index](latest/bank-gap-index.csv) | How far the best savings rate sits above the national average, and what the gap costs a saver in a year. | 7 | [/bank-gap-index](https://www.switchwize.com/bank-gap-index) |
 | [Fed hike pass-through](latest/fed-hike-pass-through.csv) | How much of each Fed rate move banks passed on to savers. | 95 | [/fed-hike-tracker](https://www.switchwize.com/fed-hike-tracker) |
 | [Fed Day Scoreboard](latest/fed-scoreboard.csv) | Which banks passed each 2026 Fed move on to savings and 1-year CD rates, and how fast. | 323 | [/fed-day-scoreboard](https://www.switchwize.com/fed-day-scoreboard) |
