@@ -1,5 +1,5 @@
 term_months,label,cd_best_apy,cd_best_bank,cd_median_apy,cd_bank_count,treasury_yield,treasury_date,best_spread_bps,median_spread_bps,verdict
-3,3-month,4.4,Popular Direct,2.75,53,4.46,2026-12-24,-6,-171,about_equal
-12,1-year,4.9,BTG Pactual Bank,4,100,4.77,2026-12-24,13,-77,cd_pays_more
-24,2-year,5,Barclays,3.5,101,4.85,2026-12-24,15,-135,cd_pays_more
-60,5-year,5.1,Popular Direct,3.4,90,4.86,2026-12-24,24,-146,cd_pays_more
+3,3-month,3.95,Bread Savings,2.73,60,4.46,2026-12-24,-51,-173,treasury_pays_more
+12,1-year,4.85,Live Oak Bank,4,114,4.77,2026-12-24,8,-77,about_equal
+24,2-year,5,Barclays,3.55,114,4.85,2026-12-24,15,-130,cd_pays_more
+60,5-year,5.1,Popular Direct,3.45,102,4.86,2026-12-24,24,-141,cd_pays_more

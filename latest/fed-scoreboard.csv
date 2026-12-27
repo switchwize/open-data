@@ -12,7 +12,7 @@ fed_move_date,fed_move_bps,product,bank,rate_before,rate_now,change_bps,days_to_
 2026-12-09,25,savings,Betterment,3.5,3.75,25,17,2026-12-26,63,moved_with_fed,2026-12-26
 2026-12-09,25,savings,Popular Direct,4.25,4.45,20,5,2026-12-14,50,moved_with_fed,2026-12-26
 2026-12-09,25,savings,Prime Alliance Bank,3.9,4.1,20,8,2026-12-17,50,moved_with_fed,2026-12-26
-2026-12-09,25,savings,Forbright Bank,3.85,4.05,20,13,2026-12-22,50,moved_with_fed,2026-12-22
+2026-12-09,25,savings,Forbright Bank,3.85,4.05,20,13,2026-12-22,50,moved_with_fed,2026-12-26
 2026-12-09,25,savings,Vio Bank,4.06,4.25,19,1,2026-12-10,48,moved_with_fed,2026-12-26
 2026-12-09,25,savings,Bask Bank,3.9,4.05,15,2,2026-12-11,38,moved_with_fed,2026-12-26
 2026-12-09,25,savings,Capital One,3.2,3.35,15,2,2026-12-11,38,moved_with_fed,2026-12-26
@@ -27,8 +27,8 @@ fed_move_date,fed_move_bps,product,bank,rate_before,rate_now,change_bps,days_to_
 2026-12-09,25,savings,Alliant Credit Union,3.01,3.01,0,,,0,unchanged,2026-12-26
 2026-12-09,25,savings,Alto Bank,3,3,0,,,0,unchanged,2026-12-26
 2026-12-09,25,savings,America First FCU,0.05,0.05,0,,,0,unchanged,2026-12-26
-2026-12-09,25,savings,Apple Bank,4,4,0,,,0,unchanged,2026-12-22
-2026-12-09,25,savings,Axos Bank,3.75,3.75,0,,,0,unchanged,2026-12-25
+2026-12-09,25,savings,Apple Bank,4,4,0,,,0,unchanged,2026-12-26
+2026-12-09,25,savings,Axos Bank,3.75,3.75,0,,,0,unchanged,2026-12-26
 2026-12-09,25,savings,Bank of America,0.04,0.04,0,,,0,unchanged,2026-12-24
 2026-12-09,25,savings,Bank5 Connect,1.5,1.5,0,,,0,unchanged,2026-12-26
 2026-12-09,25,savings,BankUnited,2.1,2.1,0,,,0,unchanged,2026-12-26
@@ -44,7 +44,7 @@ fed_move_date,fed_move_bps,product,bank,rate_before,rate_now,change_bps,days_to_
 2026-12-09,25,savings,Citizens Trust Bank,0.05,0.05,0,,,0,unchanged,2026-12-26
 2026-12-09,25,savings,Colorado Federal Savings Bank,3.85,3.85,0,,,0,unchanged,2026-12-26
 2026-12-09,25,savings,Credit One Bank,4.15,4.15,0,,,0,unchanged,2026-12-26
-2026-12-09,25,savings,E*TRADE,3.75,3.75,0,,,0,unchanged,2026-12-25
+2026-12-09,25,savings,E*TRADE,3.75,3.75,0,,,0,unchanged,2026-12-26
 2026-12-09,25,savings,EagleBank,4,4,0,,,0,unchanged,2026-12-25
 2026-12-09,25,savings,EverBank,4.2,4.2,0,,,0,unchanged,2026-12-26
 2026-12-09,25,savings,First Citizens Bank,0.1,0.1,0,,,0,unchanged,2026-12-14
@@ -73,7 +73,7 @@ fed_move_date,fed_move_bps,product,bank,rate_before,rate_now,change_bps,days_to_
 2026-12-09,25,savings,Regions Bank,0.01,0.01,0,,,0,unchanged,2026-12-26
 2026-12-09,25,savings,Ridgewood Savings Bank,3.35,3.35,0,,,0,unchanged,2026-12-14
 2026-12-09,25,savings,Salem Five Direct,3.66,3.66,0,,,0,unchanged,2026-12-26
-2026-12-09,25,savings,SoFi,0.8,0.8,0,,,0,unchanged,2026-12-25
+2026-12-09,25,savings,SoFi,0.8,0.8,0,,,0,unchanged,2026-12-26
 2026-12-09,25,savings,SouthState Bank,0.15,0.15,0,,,0,unchanged,2026-12-14
 2026-12-09,25,savings,State Employees' Credit Union,0.25,0.25,0,,,0,unchanged,2026-12-26
 2026-12-09,25,savings,Suncoast Credit Union,0.25,0.25,0,,,0,unchanged,2026-12-26
@@ -110,11 +110,11 @@ fed_move_date,fed_move_bps,product,bank,rate_before,rate_now,change_bps,days_to_
 2026-12-09,25,one_year_cd,First National Bank of America,4.3,4.5,20,6,2026-12-15,50,moved_with_fed,2026-12-26
 2026-12-09,25,one_year_cd,Synchrony,4.4,4.6,20,6,2026-12-15,50,moved_with_fed,2026-12-26
 2026-12-09,25,one_year_cd,Accordia,4.6,4.8,20,7,2026-12-16,50,moved_with_fed,2026-12-26
-2026-12-09,25,one_year_cd,American Express,3.75,3.95,20,7,2026-12-16,50,moved_with_fed,2026-12-22
+2026-12-09,25,one_year_cd,American Express,3.75,3.95,20,7,2026-12-16,50,moved_with_fed,2026-12-26
 2026-12-09,25,one_year_cd,Ridgewood Savings Bank,3.7,3.85,15,6,2026-12-15,38,moved_with_fed,2026-12-23
 2026-12-09,25,one_year_cd,TD Bank,4.15,4.3,15,13,2026-12-22,38,moved_with_fed,2026-12-26
 2026-12-09,25,one_year_cd,Credit One Bank,4.65,4.75,10,2,2026-12-11,25,moved_with_fed,2026-12-26
-2026-12-09,25,one_year_cd,Navy Federal CU,4.05,4.15,10,5,2026-12-14,25,moved_with_fed,2026-12-25
+2026-12-09,25,one_year_cd,Navy Federal CU,4.05,4.15,10,5,2026-12-14,25,moved_with_fed,2026-12-26
 2026-12-09,25,one_year_cd,CFG Bank,4.65,4.75,10,6,2026-12-15,25,moved_with_fed,2026-12-22
 2026-12-09,25,one_year_cd,Ally,4.5,4.6,10,8,2026-12-17,25,moved_with_fed,2026-12-26
 2026-12-09,25,one_year_cd,BTG Pactual Bank,4.8,4.9,10,14,2026-12-23,25,moved_with_fed,2026-12-26
@@ -132,7 +132,7 @@ fed_move_date,fed_move_bps,product,bank,rate_before,rate_now,change_bps,days_to_
 2026-12-09,25,one_year_cd,Bank5 Connect,4,4,0,,,0,unchanged,2026-12-26
 2026-12-09,25,one_year_cd,Bask Bank,4.5,4.5,0,,,0,unchanged,2026-12-26
 2026-12-09,25,one_year_cd,BECU,2.25,2.25,0,,,0,unchanged,2026-12-26
-2026-12-09,25,one_year_cd,BMO,0.75,0.75,0,,,0,unchanged,2026-12-25
+2026-12-09,25,one_year_cd,BMO,0.75,0.75,0,,,0,unchanged,2026-12-26
 2026-12-09,25,one_year_cd,Capital One,4.45,4.45,0,,,0,unchanged,2026-12-26
 2026-12-09,25,one_year_cd,Chase,0.01,0.01,0,,,0,unchanged,2026-12-24
 2026-12-09,25,one_year_cd,CIBC Bank USA,4.5,4.5,0,,,0,unchanged,2026-12-23
@@ -165,7 +165,7 @@ fed_move_date,fed_move_bps,product,bank,rate_before,rate_now,change_bps,days_to_
 2026-12-09,25,one_year_cd,TAB Bank,4.05,4.05,0,,,0,unchanged,2026-12-26
 2026-12-09,25,one_year_cd,Third Federal Savings and Loan,4.65,4.65,0,,,0,unchanged,2026-12-26
 2026-12-09,25,one_year_cd,USAA,1.8,1.8,0,,,0,unchanged,2026-12-26
-2026-12-09,25,one_year_cd,Valley Direct,3.75,3.75,0,,,0,unchanged,2026-12-25
+2026-12-09,25,one_year_cd,Valley Direct,3.75,3.75,0,,,0,unchanged,2026-12-26
 2026-12-09,25,one_year_cd,Vio Bank,4.3,4.3,0,,,0,unchanged,2026-12-26
 2026-12-09,25,one_year_cd,Washington Savings Bank,2.88,2.88,0,,,0,unchanged,2026-12-23
 2026-12-09,25,one_year_cd,WebBank,4.36,4.36,0,,,0,unchanged,2026-12-26
