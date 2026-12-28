@@ -1,0 +1,32 @@
+bank_id,bank,product,standard_apy_percent,days_at_rate,days_is_minimum,changes,raises,cuts,last_change_date,first_seen,last_seen,below_index_bps,extra_dollars_per_year_on_10000
+alliant,"Alliant Credit Union","High-Rate Savings",3.01,86,true,0,0,0,,2026-10-02,2026-12-27,26,26
+alto,"Alto Bank","Alto Online Savings Account",3.00,86,true,0,0,0,,2026-10-02,2026-12-27,27,27
+bankunited,"BankUnited","HIGH YIELD SAVINGS ACCOUNT",2.10,86,true,0,0,0,,2026-10-02,2026-12-27,117,117
+liveoak,"Live Oak Bank","Live Oak Bank Personal Savings",4.00,86,true,0,0,0,,2026-10-02,2026-12-27,-73,-73
+tab,"TAB Bank","TAB Save High Yield Savings",3.95,86,true,0,0,0,,2026-10-02,2026-12-27,-68,-68
+barclays,"Barclays","Barclays Online Savings",3.20,85,true,0,0,0,,2026-10-03,2026-12-27,7,7
+briodirect,"BrioDirect","High-Yield Savings",3.75,85,true,0,0,0,,2026-10-03,2026-12-27,-48,-48
+langley,"Langley FCU","High-Yield Savings",3.75,85,true,0,0,0,,2026-10-03,2026-12-27,-48,-48
+valley-direct,"Valley Direct","Valley Direct High Yield Savings",3.30,85,true,0,0,0,,2026-10-03,2026-12-27,-3,-3
+cit-bank,"CIT Bank","Savings Connect",3.65,84,true,0,0,0,,2026-10-04,2026-12-27,-38,-38
+fnbo-direct,"FNBO Direct","High-Yield Online Savings Account",3.00,84,true,0,0,0,,2026-10-04,2026-12-27,27,27
+eaglebank,"EagleBank","Eagle High-Yield Savings Account",4.00,77,true,0,0,0,,2026-10-11,2026-12-27,-73,-73
+andrews-fcu,"Andrews Federal Credit Union","High Yield Savings Account",3.15,35,true,0,0,0,,2026-11-22,2026-12-27,12,12
+dcu,"Digital Federal Credit Union (DCU)","Advantage Savings",3.00,35,true,0,0,0,,2026-11-22,2026-12-27,27,27
+lake-michigan-cu,"Lake Michigan Credit Union","Max Savings",1.75,35,true,0,0,0,,2026-11-22,2026-12-27,152,152
+nasa-fcu,"NASA Federal Credit Union","Prime Savings",0.10,35,true,0,0,0,,2026-11-22,2026-12-27,317,317
+bank5-connect,"Bank5 Connect","Connect Savings",1.50,29,true,0,0,0,,2026-11-28,2026-12-27,177,177
+first-internet-bank,"First Internet Bank of Indiana","Free Savings",0.80,29,true,0,0,0,,2026-11-28,2026-12-27,247,247
+zynlo,"Zynlo Bank","ZYNLO Tomorrow Savings Account",4.30,19,false,2,2,0,2026-12-08,2026-10-03,2026-12-27,-103,-103
+capital-one,"Capital One","360 Performance Savings",3.35,17,false,2,2,0,2026-12-10,2026-10-02,2026-12-27,-8,-8
+marcus,"Marcus by Goldman Sachs","Online Savings Account",3.75,16,false,1,1,0,2026-12-11,2026-10-02,2026-12-27,-48,-48
+american-express,"American Express","High Yield Savings Account",3.35,12,false,2,2,0,2026-12-15,2026-10-02,2026-12-27,-8,-8
+ally,"Ally","Ally Bank Savings Account",3.35,11,false,2,2,0,2026-12-16,2026-10-02,2026-12-27,-8,-8
+newtek,"Newtek Bank","Personal High Yield Savings",4.60,11,false,1,1,0,2026-12-16,2026-11-28,2026-12-27,-133,-133
+prime-alliance,"Prime Alliance Bank","Personal Savings",4.10,10,false,1,1,0,2026-12-17,2026-10-04,2026-12-27,-83,-83
+bask,"Bask Bank","Savings",4.05,1,false,1,1,0,2026-12-26,2026-10-02,2026-12-27,-78,-78
+bread,"Bread Savings","Bread Savings High-Yield Savings Account",4.25,1,false,2,2,0,2026-12-26,2026-10-02,2026-12-27,-98,-98
+forbright,"Forbright Bank","Growth Savings",4.05,1,false,1,1,0,2026-12-26,2026-10-02,2026-12-27,-78,-78
+sallie-mae,"Sallie Mae Bank","Sallie Mae High-Yield Savings Account",4.10,1,false,2,2,0,2026-12-26,2026-10-02,2026-12-27,-83,-83
+synchrony,"Synchrony Bank","High Yield Savings",4.00,1,false,1,1,0,2026-12-26,2026-11-26,2026-12-27,-73,-73
+vio,"Vio Bank","Online Savings Account",4.25,1,false,2,2,0,2026-12-26,2026-10-02,2026-12-27,-98,-98
