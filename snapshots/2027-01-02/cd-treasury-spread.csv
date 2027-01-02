@@ -1,0 +1,5 @@
+term_months,label,cd_best_apy,cd_best_bank,cd_median_apy,cd_bank_count,treasury_yield,treasury_date,best_spread_bps,median_spread_bps,verdict
+3,3-month,4.46,WebBank,3,79,4.46,2026-12-31,0,-146,about_equal
+12,1-year,4.86,WebBank,4,153,4.82,2026-12-31,4,-82,about_equal
+24,2-year,5,Barclays,3.55,152,4.98,2026-12-31,2,-143,about_equal
+60,5-year,5.1,Popular Direct,3.4,139,5.04,2026-12-31,6,-164,about_equal
